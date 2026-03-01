@@ -1,0 +1,6 @@
+spotipy
+python-dotenv
+yt-dlp
+ytmusicapi
+pandas
+requests
