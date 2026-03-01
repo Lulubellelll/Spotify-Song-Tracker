@@ -68,4 +68,4 @@ sst/
 
 ## License
 
-This project is provided as-is for personal use.
+[MIT](LICENSE)
