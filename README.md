@@ -1,4 +1,4 @@
-# SST — Spotify Song Transfer
+# SST — Spotify Song Tracker
 
 A CLI tool that downloads audio from your Spotify playlists (or Liked Songs) via YouTube Music. Also tracks songs that get silently removed from your library between runs.
 
