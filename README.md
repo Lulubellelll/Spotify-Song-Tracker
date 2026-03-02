@@ -66,6 +66,17 @@ sst/
     musicbrainz.py # MusicBrainz ISRC lookup (1 req/sec)
 ```
 
+## Roadmap
+
+- [x] Download audio from Spotify playlists via YouTube Music
+- [x] ISRC fallback resolution (Deezer / MusicBrainz)
+- [x] Detect deleted songs between runs and keep a diary
+- [ ] Missing songs diary viewer 
+- [ ] Automatic Google Drive upload (rclone)
+- [ ] Scheduled runs via GitHub Actions
+- [ ] Multi-playlist support in a single run
+- [ ] Deletion alerts (Telegram)
+
 ## License
 
 [MIT](LICENSE)
