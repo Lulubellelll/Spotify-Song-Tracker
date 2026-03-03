@@ -77,6 +77,10 @@ sst/
 - [ ] Multi-playlist support in a single run
 - [ ] Deletion alerts (Telegram)
 
+## Contributing
+
+Contributions are welcome. You can pick up anything from the roadmap above or bring your own ideas. Open a PR and we'll go from there.
+
 ## License
 
 [MIT](LICENSE)
